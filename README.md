@@ -22,4 +22,4 @@ Follow this steps
 - Click new
 - Paste your local ssh keys
 
-You can search for gpu
+and then you can search for gpu and start renting.
