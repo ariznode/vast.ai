@@ -1,0 +1,24 @@
+# Create ssh key on your local using powershell
+
+```bash
+ssh-keygen -t rsa -b 4096
+```
+Just press enter for all uestion
+
+Run this command for show your ssh keys
+
+```bash
+cat ~/.ssh/id_rsa.pub
+```
+then you need to show your ssh key then copy it or save on notepad
+
+<img src="https://drive.google.com/uc?export=view&id=19PlXkC8GuQWs8D-8822rQ8C6S-45C7fi" >
+
+Copy all of cencored
+
+Then Go to https://cloud.vast.ai/
+follow this steps
+
+- Go to keys
+- Click new
+- Paste your ssh keys previouse
