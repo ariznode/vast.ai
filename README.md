@@ -12,6 +12,9 @@ Run this command for show your ssh keys
 ```bash
 cat ~/.ssh/id_rsa.pub
 ```
+
+<img src="https://drive.google.com/uc?export=view&id=19PlXkC8GuQWs8D-8822rQ8C6S-45C7fi" >
+
 then you need to show your ssh key then copy it or save on notepad
 
 #### Go to https://cloud.vast.ai/
