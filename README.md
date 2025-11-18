@@ -1,4 +1,6 @@
-# Create ssh key on your local using powershell
+# How to rent GPU on Vast
+
+### Create ssh key on your local using powershell
 
 ```bash
 ssh-keygen -t rsa -b 4096
